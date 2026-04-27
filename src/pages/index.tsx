@@ -7,8 +7,14 @@ export default function Home() {
       <head>
         <title>Praktikum Next.js Pages Router</title>
       </head>
-      <h1>Praktikum Next.js Pages Router</h1> <br />
+
+      <h1>Praktikum Next.js Pages Router</h1>
+      <br />
       <p>Mahasiswa D4 Pengembangan Web</p>
+
+      <hr />
+
+      <h2>{process.env.NEXT_PUBLIC_APP_NAME}</h2>
     </div>
   );
 }
